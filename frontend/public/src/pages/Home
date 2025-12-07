@@ -1,0 +1,14 @@
+import React from 'react';
+export default function Home(){
+  return (
+    <div>
+      <h1>Welcome to ConsultOpen (MERN)</h1>
+      <p>This is a simple demonstration of functionality originally built with WordPress.</p>
+      <ul>
+        <li>Book appointments</li>
+        <li>Contact form (inquiries)</li>
+        <li>Admin panel to view submissions</li>
+      </ul>
+    </div>
+  );
+}
